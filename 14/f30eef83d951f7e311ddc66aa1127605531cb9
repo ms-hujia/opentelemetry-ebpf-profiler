@@ -1,0 +1,30 @@
+design-docs/1956-sample-filter/README.md
+  s_c9b8fe57c9898c::t_cdd49d1e3f7109 42
+  s_c9b8fe57c9898c::t_f19e292faa2875 40
+  s_4f0e7bb1896c4a::t_e931d048b7aebb 52-61
+  s_c9b8fe57c9898c::t_e58666e223ba81 38-39,41,43-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "14f30eef83d951f7e311ddc66aa1127605531cb9",
+  "prompts": {},
+  "sessions": {
+    "s_4f0e7bb1896c4a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fbf8b581-41ca-4b61-978b-ab596ea16c13",
+        "model": "unknown"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    },
+    "s_c9b8fe57c9898c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30dd51a2-5970-4ec4-b88b-2125bb09fd2d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
