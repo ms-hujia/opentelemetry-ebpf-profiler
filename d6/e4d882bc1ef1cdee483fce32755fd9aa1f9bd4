@@ -1,0 +1,20 @@
+design-docs/1956-sample-filter/README.md
+  s_4f0e7bb1896c4a::t_52ec7e3fc7eb05 59
+  s_4f0e7bb1896c4a::t_dc8863e650ffa0 27-58,60-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "d6e4d882bc1ef1cdee483fce32755fd9aa1f9bd4",
+  "prompts": {},
+  "sessions": {
+    "s_4f0e7bb1896c4a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fbf8b581-41ca-4b61-978b-ab596ea16c13",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
