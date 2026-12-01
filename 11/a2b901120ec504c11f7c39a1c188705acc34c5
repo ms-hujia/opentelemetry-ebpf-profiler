@@ -1,10 +1,15 @@
 metrics/metrics.json
   s_bbb7766d9c90dd::t_84ddcc6c75a30a 2291-2292,2315-2318
+  s_bbb7766d9c90dd::t_a55918d746e202 2312-2314,2319
 metrics/ids.go
   s_bbb7766d9c90dd::t_dec81ddb66a0f9 712
+  s_bbb7766d9c90dd::t_a55918d746e202 710-711,714
 processmanager/execinfomanager/manager.go
   s_bbb7766d9c90dd::t_ec814855d1bbe3 274
   s_bbb7766d9c90dd::t_5762929398f0b9 308-310,315-316
+  s_bbb7766d9c90dd::t_3864c096d09696 305-307,311-314,317-327
+  s_bbb7766d9c90dd::t_94ba4b6ccd592a 586-587
+  s_bbb7766d9c90dd::t_0e7ac4717f1c62 528
 ---
 {
   "schema_version": "authorship/3.0.0",
