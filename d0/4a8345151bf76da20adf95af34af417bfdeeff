@@ -1,0 +1,28 @@
+metrics/ids.go
+  s_bbb7766d9c90dd::t_1a4eb39f50b033 713
+processmanager/execinfomanager/manager.go
+  s_bbb7766d9c90dd::t_fb953bd18a2ae3 313-314,318-321
+  s_bbb7766d9c90dd::t_2a7f0d2386abbf 476
+  s_bbb7766d9c90dd::t_c71cb4cc369a80 326-336
+  s_bbb7766d9c90dd::t_3a2a13924b2a8d 551
+processmanager/execinfomanager/stackdelta_bytes_test.go
+  s_bbb7766d9c90dd::t_3490eb4532f8c5 1-67
+metrics/metrics.json
+  s_bbb7766d9c90dd::t_1eca5bf296e87a 2289
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "d04a8345151bf76da20adf95af34af417bfdeeff",
+  "prompts": {},
+  "sessions": {
+    "s_bbb7766d9c90dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0fc0f397-2093-4949-8370-1a25199c5fed",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
