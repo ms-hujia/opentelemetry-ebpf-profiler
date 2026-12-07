@@ -1,0 +1,47 @@
+processmanager/execinfomanager/manager.go
+  s_a2579210617d6f::t_ca41bea6f40f12 49-52
+  s_a2579210617d6f::t_be21e530199d91 10
+  s_a2579210617d6f::t_074abd82997a39 195,200-201
+  s_a2579210617d6f::t_055911fa814a9e 196-197,199
+  s_a2579210617d6f::t_77198e416901a5 405-410
+  s_a2579210617d6f::t_04d1bf4780f463 333-344
+  s_a2579210617d6f::t_8ee736e59b3af2 611-616
+  s_a2579210617d6f::t_c5c1581a6a3106 122-123
+  s_a2579210617d6f::t_e2f0ebb5a9f73c 301-302
+  s_a2579210617d6f::t_30f009660a30f3 551
+  s_a2579210617d6f::t_7be4bfc91db9b1 90-93
+  s_a2579210617d6f::t_1c4aa521e3d9df 97-98,103
+  s_a2579210617d6f::t_fb55dc7a1ae471 198
+  s_a2579210617d6f::t_5a38dff801b8d1 300
+tracer/tracer.go
+  s_a2579210617d6f::t_b72d423966c6f8 370-381
+  s_a2579210617d6f::t_6c3f60d8139b81 382
+  s_a2579210617d6f::t_43629cee7d94c9 256-258
+metrics/ids.go
+  s_a2579210617d6f::t_d5c299d33be438 713-715,717
+processmanager/manager.go
+  s_a2579210617d6f::t_f59c9417f39b0e 76-77
+  s_a2579210617d6f::t_9783cc8d68f686 102-103
+metrics/metrics.json
+  s_a2579210617d6f::t_f7129bca7df21c 2320-2326
+collector/config/config_linux.go
+  s_a2579210617d6f::t_a2f3210463104a 67
+collector/receiver_linux.go
+  s_a2579210617d6f::t_8bb4a06fbe0860 265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "62f62989d107bcce0822f239cee30614b2a7477f",
+  "prompts": {},
+  "sessions": {
+    "s_a2579210617d6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "674ac84c-e57e-4d57-af7c-48e1c410a02d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
