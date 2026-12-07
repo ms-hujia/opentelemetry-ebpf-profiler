@@ -1,0 +1,23 @@
+processmanager/execinfomanager/manager.go
+  s_a2579210617d6f::t_a10c489ee922be 91-92,301-302
+metrics/metrics.json
+  s_a2579210617d6f::t_a10c489ee922be 2322-2323
+metrics/ids.go
+  s_a2579210617d6f::t_a10c489ee922be 713
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "41764cc699820f859af8f483d3101b6671c5e812",
+  "prompts": {},
+  "sessions": {
+    "s_a2579210617d6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "674ac84c-e57e-4d57-af7c-48e1c410a02d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
