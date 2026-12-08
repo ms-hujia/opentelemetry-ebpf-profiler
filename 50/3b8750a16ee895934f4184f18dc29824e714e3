@@ -1,0 +1,26 @@
+metrics/ids.go
+  s_a2579210617d6f::t_1aedc08e791c45 716-718,720
+metrics/metrics.json
+  s_a2579210617d6f::t_1aedc08e791c45 2327-2333
+tracer/tracer.go
+  s_a2579210617d6f::t_ff84d0e5fad362 358-371
+  s_a2579210617d6f::t_35ef85110c282a 248-250
+processmanager/manager.go
+  s_a2579210617d6f::t_dec560e3e342ea 79-80,112-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "503b8750a16ee895934f4184f18dc29824e714e3",
+  "prompts": {},
+  "sessions": {
+    "s_a2579210617d6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "674ac84c-e57e-4d57-af7c-48e1c410a02d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
