@@ -1,0 +1,24 @@
+processmanager/execinfomanager/manager.go
+  s_a2579210617d6f::t_4e7e543c557480 299-302,314-324
+  s_a2579210617d6f::t_9ff9e8b9beb7b8 96
+processmanager/manager.go
+  s_a2579210617d6f::t_7dec4d119d309b 205,207-208,210-212,216-218
+  s_a2579210617d6f::t_7645c5a1ea2215 219
+  s_a2579210617d6f::t_59d087f0b1a833 169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "4a471b121f37b4928741b7e0700bd5a5fbc5752c",
+  "prompts": {},
+  "sessions": {
+    "s_a2579210617d6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "674ac84c-e57e-4d57-af7c-48e1c410a02d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
