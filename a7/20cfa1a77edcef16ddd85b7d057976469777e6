@@ -1,0 +1,33 @@
+processmanager/execinfomanager/manager.go
+  s_a2579210617d6f::t_8e7e0b51d8c1a7 410-411
+  s_a2579210617d6f::t_b83a51a37b7c69 94-98,102-103,108,122-127,197,199-205,313,315,346-348,402,412
+  s_a2579210617d6f::t_a8669e241f7a48 10,49-52,90-93,413-415
+metrics/ids.go
+  s_a2579210617d6f::t_711bdd5230a69e 713-715,717
+metrics/metrics.json
+  s_a2579210617d6f::t_68e2d6ebd3e939 2320-2326
+tracer/tracer.go
+  s_a2579210617d6f::t_ba24711127db50 256-258,370-382
+collector/config/config_linux.go
+  s_a2579210617d6f::t_6f63f54b9b5d24 67
+collector/receiver_linux.go
+  s_a2579210617d6f::t_3eb36a92a2c2bb 265
+processmanager/manager.go
+  s_a2579210617d6f::t_af85ce11b40bb7 76-77,102-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "a720cfa1a77edcef16ddd85b7d057976469777e6",
+  "prompts": {},
+  "sessions": {
+    "s_a2579210617d6f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "674ac84c-e57e-4d57-af7c-48e1c410a02d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "ms-hujia <48512395+ms-hujia@users.noreply.github.com>"
+    }
+  }
+}
